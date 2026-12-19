@@ -1,0 +1,24 @@
+{
+  "name": "sarab---fast-food-restaurant-",
+  "version": "1.0.0",
+  "description": "",
+  "main": "javascript.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ramachandran04/Sarab---Fast-Food-Restaurant-.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/ramachandran04/Sarab---Fast-Food-Restaurant-/issues"
+  },
+  "homepage": "https://github.com/ramachandran04/Sarab---Fast-Food-Restaurant-#readme",
+  "dependencies": {
+    "bootstrap": "^5.3.9"
+  }
+}
